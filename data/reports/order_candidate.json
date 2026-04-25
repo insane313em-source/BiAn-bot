@@ -1,0 +1,23 @@
+{
+  "symbol": "ETHUSDT",
+  "side": "UP",
+  "T_minutes": 30,
+  "delta": 0.001,
+  "p_hist": 0.55006129955047,
+  "p_model": 0.21000950269242952,
+  "p_blend": 0.36309063354853266,
+  "support": {
+    "hist_n": 2447,
+    "wilson_lo": 0.5302865546131589,
+    "wilson_hi": 0.5696791061623071
+  },
+  "state": {
+    "rv_5m": 0.0003804009096270586,
+    "rv_15m": 0.00023233142204369243
+  },
+  "guardrails": {
+    "min_support": 500,
+    "min_wilson_lo": 0.02,
+    "blend_w": 0.5
+  }
+}

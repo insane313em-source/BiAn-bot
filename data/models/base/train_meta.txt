@@ -1,0 +1,9 @@
+source_features=data/features/training\features_20251227_compacted.parquet
+rows_total=172728
+rows_train=138182
+rows_valid=34546
+features=['delta_over_sqrtT', 'rv_5m', 'rv_15m']
+train_brier=0.1500183111868817
+valid_brier=0.10525618942414024
+valid_logloss=0.29858066736305594
+valid_auc=0.8991344506559112

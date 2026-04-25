@@ -1,0 +1,8 @@
+{"ts_utc": "2025-12-27T20:07:15.850281+00:00", "type": "abort", "reason": "user_abort", "input": "yes"}
+{"ts_utc": "2025-12-27T20:09:14.669083+00:00", "type": "dry_run_confirmed", "symbol": "ETHUSDT", "qty": 0.068, "entry_ref": 2930.6}
+{"ts_utc": "2025-12-27T20:26:03.205866+00:00", "type": "dry_run_confirmed", "symbol": "ETHUSDT", "qty": 0.068, "entry_ref": 2930.41}
+{"ts_utc": "2025-12-27T20:36:29.187943+00:00", "type": "dry_run_confirmed", "symbol": "ETHUSDT", "qty": 0.068, "entry_ref": 2930.13}
+{"ts_utc": "2025-12-27T20:45:58.237859+00:00", "type": "time_sync", "offset_ms": -7795}
+{"ts_utc": "2025-12-27T21:03:58.041250+00:00", "type": "time_sync", "offset_ms": -7798}
+{"ts_utc": "2025-12-27T21:07:25.497100+00:00", "type": "time_sync", "offset_ms": -7798}
+{"ts_utc": "2025-12-27T21:32:53.250417+00:00", "type": "time_sync", "offset_ms": -7801}

@@ -1,0 +1,23 @@
+# Python / venv
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data (按你项目实际情况可调整)
+data/raw/
+data/cache/
+*.parquet
